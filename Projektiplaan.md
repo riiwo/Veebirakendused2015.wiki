@@ -3,7 +3,7 @@
 
  a)Git repositoorium.<br>
  b)Prototüüp.<br>
- c)Test keskkond.
+ c)Test keskkond. http://valimised.azurewebsites.net/
 ### 2. Etapp
   a)Andmebaasi ülesseadmine, mõned test kasutajad.<br>
   b)Projektiplaan<br>
