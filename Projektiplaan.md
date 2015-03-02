@@ -7,6 +7,7 @@
   b)Projektiplaan
   c)ID-Kaardi sisselogimine
   d)Disainiparandus/täiendus
+  e)Olemas baasfunktsionaalsus.
 ### 3. Etapp
   a)Andmebaasi täiendamine 
   b)MYSQL käskude kasutamine
