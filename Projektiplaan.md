@@ -1,26 +1,28 @@
 ### 1. Etapp
-  a)Git repositoorium.
-  b)Prototüüp.
-  c)Test keskkond.
+
+
+ a)Git repositoorium.<br>
+ b)Prototüüp.<br>
+ c)Test keskkond.
 ### 2. Etapp
-  a)Andmebaasi ülesseadmine, mõned test kasutajad.
-  b)Projektiplaan
-  c)ID-Kaardi sisselogimine
-  d)Disainiparandus/täiendus
+  a)Andmebaasi ülesseadmine, mõned test kasutajad.<br>
+  b)Projektiplaan<br>
+  c)ID-Kaardi sisselogimine.<br>
+  d)Disainiparandus/täiendus.<br>
   e)Olemas baasfunktsionaalsus.
 ### 3. Etapp
-  a)Andmebaasi täiendamine 
-  b)MYSQL käskude kasutamine
-  c)Disainiparandus/täiendus
+  a)Andmebaasi täiendamine. <br>
+  b)MYSQL käskude kasutamine. <br>
+  c)Disainiparandus/täiendus. <br>
 ### 4. Etapp
-  a)Meldimine
-  b)Disainiparandus/täiendus
+  a)Meldimine.<br>
+  b)Disainiparandus/täiendus.
 ### 5. Etapp
-  a)AJAX käsud, live statistika.
+  a)AJAX käsud, live statistika.<br>
   b)Disainiparandus/täiendus
 ### 6. Etapp
-  a)Automaattestid
-  b)Jõudlustestid
+  a)Automaattestid.<br>
+  b)Jõudlustestid.
 ### 7. Etapp
-  a)Buggide parandamine
-  b)Üldine parandus ja lihtvimine
+  a)Buggide parandamine.<br>
+  b)Üldine parandus ja lihtvimine.
