@@ -7,7 +7,7 @@
 ### 2. Etapp
   a)Andmebaasi ülesseadmine, mõned test kasutajad.<br>
   b)Projektiplaan<br>
-  c)ID-Kaardi sisselogimine (autentimine).<br>
+  c)Kasutaja autentimine.<br>
   d)Disainiparandus/täiendus.<br>
   e)Olemas baasfunktsionaalsus.
 ### 3. Etapp
