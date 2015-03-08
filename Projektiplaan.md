@@ -15,18 +15,18 @@
   b)MYSQL käskude kasutamine, andmete esitamine. <br>
   c)Andmebaasi andmete koondamine.<br>
   d)Disainiparandus/täiendus. <br>
+  e)Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - html5
 ### 4. Etapp
   a)Meldimine.<br>
   b)Disainiparandus/täiendus.<br>
-  c)Data push.
+  c)Data push.<br>
+  d)Päringute arvu ja mahu piiramine.<br>
+  e)AJAX käsud, live statistika.<br>
 ### 5. Etapp
-  a)AJAX käsud, live statistika.<br>
-  b)Disainiparandus/täiendus.<br>
-  c)Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - html5
+  a)Disainiparandus/täiendus.<br>
 ### 6. Etapp
   a)Automaattestid.<br>
   b)Jõudlustestid.<br>
-  c)Päringute arvu ja mahu piiramine.
 ### 7. Etapp
   a)Buggide parandamine.<br>
   b)Üldine parandus ja lihtvimine.
