@@ -1,9 +1,7 @@
 ### 1. Etapp
-
-
- a)Git repositoorium.<br>
- b)Prototüüp.<br>
- c)Test keskkond. http://valimised.azurewebsites.net/
+  a)Git repositoorium.<br>
+  b)Prototüüp.<br>
+  c)Test keskkond. http://valimised.azurewebsites.net/
 ### 2. Etapp
   a)Andmebaasi ülesseadmine, mõned test kasutajad.<br>
   b)Projektiplaan<br>
@@ -15,7 +13,9 @@
   b)MYSQL käskude kasutamine, andmete esitamine. <br>
   c)Andmebaasi andmete koondamine.<br>
   d)Disainiparandus/täiendus. <br>
-  e)Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - html5
+  e)Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - html5 <br>
+  f)Andmebaasi turvalisuse loomine
+  d)Otsingu ülesseadmine
 ### 4. Etapp
   a)Meldimine.<br>
   b)Disainiparandus/täiendus.<br>
