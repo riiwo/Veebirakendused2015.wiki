@@ -1,3 +1,6 @@
-### Esimene praks.
+## **Etapid**
 
-Connectisime githubi azure'ga / teeme lihtsa html prototüübi. Jne.
+[1. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/1.-etapp/)<br>
+[2. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/2.-etapp/)<br>
+[3. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/3.-etapp/)<br>
+[4. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/4.-etapp/)<br>
