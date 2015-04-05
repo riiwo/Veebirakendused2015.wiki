@@ -1,3 +1,5 @@
+##**[Projektiplaan](https://github.com/riiwo/Veebirakendused2015/wiki/AJAX/)**
+
 ## **Etapid**
 
 [1. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/1.-etapp/)<br>
@@ -6,3 +8,4 @@
 [4. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/4.-etapp/)<br>
 
 ##**[AJAX](https://github.com/riiwo/Veebirakendused2015/wiki/AJAX/)**
+
