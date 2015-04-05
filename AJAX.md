@@ -2,4 +2,6 @@
 
 2) Hääletamisnupp töötab antud lehel samamoodi AJAXit kasutades. Ka seal ei lahkuta lehelt ja kuvatakse kas hääl anti,muudeti või tegevus nurjus. Samuti teeb see raskemaks võltsimise.</br>
 
-3) Kasutame AJAX XML ja XSLT kombinatsiooni (2) sarnaselt veel ka setcandidate.php lehel, millega lisatakse kandidatuur mingile kindlale valimisele mingis kindlas ringkonnas ja mingis kindlas erakonnas.      
+3) Kasutame AJAX XML ja XSLT kombinatsiooni (2) sarnaselt veel ka setcandidate.php lehel, millega lisatakse kandidatuur mingile kindlale valimisele mingis kindlas ringkonnas ja mingis kindlas erakonnas.
+
+4) AJAX-it jQuery kujul kasutamise kasutaja registreerimisel, et saaks lehte uuendamata kontrollida sisestatud väljade korrektsust. 
