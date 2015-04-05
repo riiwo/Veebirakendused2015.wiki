@@ -8,4 +8,5 @@
 [4. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/4.-etapp/)<br>
 
 ##**[AJAX](https://github.com/riiwo/Veebirakendused2015/wiki/AJAX/)**
+##**[Optimeerimine](https://github.com/riiwo/Veebirakendused2015/wiki/Esialgne-projektiplaan/)**
 
