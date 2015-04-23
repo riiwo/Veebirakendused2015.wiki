@@ -1,4 +1,4 @@
-Algne seisund:<br>
+**Algne seisund**:<br>
 tools.pingdom.com: laadimise aeg: **1.44 sekundit, maht 222.1 kB.**
 Google PageSpeed 69/100 Mobiilis ja 84/100 Arvutis<br>
 1) Soovitatakse JavaScript ja CSS panna dokumendi sisse mitte, seda väljast kutsuda.<br>
@@ -12,7 +12,7 @@ On asjakohane, sest väheneb css laadimine 66%<br>
 Tehtud asjad:<br>
 1) css minimaliseeritud<br>
 2) JS, CSS, pildid lisatud cache<br>
-Seisund hiljem:<br>
+**Seisund hiljem**:<br>
 tools.pingdom.com: laadimise aeg: **1.36 sekundit, maht 207.1 kB.**
 Google PageSpeed 69/100 Mobiilis ja 84/100 Arvutis<br>
 
