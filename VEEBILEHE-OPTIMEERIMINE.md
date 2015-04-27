@@ -9,7 +9,7 @@ On asjakohane, sest neid laetakse pidevalt ja kasutatakse igal lehel.<br>
 Ei ole asjakohane, sest pilte laetakse väga vähe<br>
 4) Soovitatakse minimaliseerida css-i<br>
 On asjakohane, sest väheneb css laadimine 66%<br>
-Tehtud asjad:<br>
+**Tehtud asjad:**<br>
 1) css minimaliseeritud<br>
 2) JS, CSS, pildid lisatud cache<br>
 **Seisund hiljem**:<br>
