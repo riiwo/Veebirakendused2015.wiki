@@ -6,6 +6,7 @@
 [2. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/2.-etapp/)<br>
 [3. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/3.-etapp/)<br>
 [4. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/4.-etapp/)<br>
+[5. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/5.-etapp)<br>
 
 ##**[AJAX](https://github.com/riiwo/Veebirakendused2015/wiki/AJAX/)**
 ##**[Optimeerimine](https://github.com/riiwo/Veebirakendused2015/wiki/VEEBILEHE-OPTIMEERIMINE/)**
