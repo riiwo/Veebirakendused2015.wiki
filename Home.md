@@ -9,6 +9,7 @@
 [5. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/5.-etapp)<br>
 [6. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/6.-etapp)<br>
 
+##**[Automaattestid](https://github.com/riiwo/Veebirakendused2015/wiki/Automaattestid)**
 ##**[Jõudlustestid](https://github.com/riiwo/Veebirakendused2015/wiki/J%C3%B5udlustestid)**
 ##**[AJAX, Ajax bookmarks](https://github.com/riiwo/Veebirakendused2015/wiki/AJAX,-Ajax-bookmarks)**
 ##**[Optimeerimine](https://github.com/riiwo/Veebirakendused2015/wiki/VEEBILEHE-OPTIMEERIMINE/)**
