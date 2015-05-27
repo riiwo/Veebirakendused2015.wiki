@@ -8,6 +8,7 @@
 [4. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/4.-etapp/)<br>
 [5. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/5.-etapp)<br>
 [6. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/6.-etapp)<br>
+[7. etapp](https://github.com/riiwo/Veebirakendused2015/wiki/7.-etapp)<br>
 
 ##**[Automaattestid](https://github.com/riiwo/Veebirakendused2015/wiki/Automaattestid)**
 ##**[Jõudlustestid](https://github.com/riiwo/Veebirakendused2015/wiki/J%C3%B5udlustestid)**
